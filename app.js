@@ -21,7 +21,7 @@ async function renderizar() {
         span.textContent = p.nome;
 
         const btnEditar = document.createElement("button");
-        btnEditar.textContent = "✏️";
+        btnEditar.textContent = "Editar";
         btnEditar.classList.add("edit");
 
         btnEditar.addEventListener("click", async () => {
@@ -33,7 +33,7 @@ async function renderizar() {
         });
 
         const btnDelete = document.createElement("button");
-        btnDelete.textContent = "🗑️";
+        btnDelete.textContent = "Deletar";
         btnDelete.classList.add("delete");
 
         btnDelete.addEventListener("click", async () => {
